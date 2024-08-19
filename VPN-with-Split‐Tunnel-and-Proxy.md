@@ -16,4 +16,9 @@ Here, too, two problems become apparent:
 # Solution
 The remedy is therefore a TCP-based WireGuard implementation such as [EduVPN](https://www.eduvpn.org/running-wireguard-over-tcp-a-solution-for-udp-blocking-issues/)
 
+So wrapping the UDP packages in a TCP package using [proxyguard](https://codeberg.org/eduVPN/proxyguard)
+
 # further requirements
+The outlined solution works fine if all traffic should be treated the same way, but what if you also want to access your own, private network at home?
+
+In this case the traffic must be split between the common, that just should run over the VPN server and the private that must be routed into your own network.
